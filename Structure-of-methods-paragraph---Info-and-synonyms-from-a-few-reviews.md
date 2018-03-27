@@ -20,7 +20,8 @@ factorial (int x int), (Synonym included: fully crossed)
 ## 
 Follow-up:	Will contain a duration
 
-## Consent:	Given (prayer review)
+## Consent:	
+Given (prayer review)
 
 ## Duration:	
 Up to …
@@ -50,8 +51,8 @@ Not specified
 
 Divided by (),:
 
-## 
-Country:	also comes up in participants section	Country, multi-centre (countries,), not reported. 
-## 
-Setting:             also in participants section	Inpatients, outpatients, inpatients and outpatients, outpatients and inpatients, [out/in patients] of/ from …, not reported, + country
+## Country:	
+also comes up in participants section	Country, multi-centre (countries,), not reported. 
+## Setting:             
+also in participants section	Inpatients, outpatients, inpatients and outpatients, outpatients and inpatients, [out/in patients] of/ from …, not reported, + country
 Divided by: ,
