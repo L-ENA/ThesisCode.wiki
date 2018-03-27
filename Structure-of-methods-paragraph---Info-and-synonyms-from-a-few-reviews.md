@@ -52,7 +52,7 @@ Not specified
 Divided by (),:
 
 ## Country:	
-also comes up in participants section	Country, multi-centre (countries,), not reported. 
+also comes up in participants section	Country, multi-centre (countries,), not reported. UK and USA are usually/always? abbreviated
 ## Setting:             
 also in participants section	Inpatients, outpatients, inpatients and outpatients, outpatients and inpatients, [out/in patients] of/ from …, not reported, + country
 Divided by: ,
