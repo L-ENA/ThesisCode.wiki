@@ -8,33 +8,39 @@ or other unique ID to refer to the study. This might be added from an external s
 
 
 **Duration of trial** 
--> could be taken from subgroups, characteristics of included studies table (Methods) Should be there as 2 attributes -> prose and cleaned
+-> could be taken from subgroups and/or characteristics of included studies table (Methods) 
+Should be there as 2 attributes -> prose and cleaned
 
 **Allocation** 
--> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise. Should be there as 2 attributes -> prose and cleaned
+-> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise. 
+Should be there as 2 attributes -> prose and cleaned
 
 
 **Blinding**
 -> methods or possibly also participants section of characteristics table prose. With support of risk of bias table, similar to "allocation"
+Should be there as 2 attributes -> prose and cleaned
 
 **Patients**
--> in or outpatients? or both? From prose, Should be there as 2 attributes -> prose and cleaned
+-> in or outpatients? or both? From prose, 
+Should be there as 2 attributes -> prose and cleaned
 
 
 **Sex:**
 How many males/ Females. Make 2 attributes, cleaned and prose. Think about how the cleaned attribute should look like, e.g. should it say female or wom[ae]n? saying only female and male could be less complicated
+Should be there as 2 attributes -> prose and cleaned
 
 **Boolean rct**
 that gives info on whether this trial is an RCT. info could be derived from trial design or prose. Need more info whether all paralell/crossover and factorial designs are RCTs
 
 **Diagnosis:**
-to be analysed. Should be 2 attributes, cleaned diagnosis and prose
+to be analysed.Could use some specific regexes for cleaning
+Should be 2 attributes, cleaned diagnosis and prose
 
 **History:**
 to be analysed. mean age of onset or other info on history of disease. cleaning migh be hard
 
 **Characteristics of included participants**
-->to be analysed. one precise prose String might make sense here, variation might be too big . some cleaning algorithms could be applied anyway, but we need to know exactly for what to screen and what to change
+->to be analysed. one precise prose String might make sense here, variation might be too big . some cleaning regex could be applied anyway, but we need to know exactly for what to screen and what to change
 
 **Characteristics of excluded participants:**
 same as characteristics of included
