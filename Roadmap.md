@@ -70,3 +70,54 @@ protected List<Object> **referenceList** = new ArrayList<>(); ///////List that w
 protected List<Object> **outcomeList** = new ArrayList<>();///array list that will contain all outcome objects and their data
 
 Other attributes are going to be added, see Todo section for more info
+
+## private attributes that are used for extraction and cleaning purposes only
+
+private int breakBiasVerification;
+
+	private Matcher m;
+
+	private Pattern design = Pattern.compile("([Dd]esign)+");
+
+	//parallel
+
+	private Pattern parallelDesign = Pattern.compile("([pP]arallel)+|([Bb]etween\\s[Pp]atient(s)?)+|([Nn]on(-|\\s)[Cc]ross(ed)?-?\\s?[Oo](ver))+");
+
+	private Pattern parallelDesignCleaner = Pattern.compile("([Dd]esign)+|([pP]arallel)+|([Gg]roup(s)?)+|([Ss]tud(y|ies))?+|[:(),.]+");
+
+	//cross over, crossed over, crossover, cross-over, crossed-over + caps variations
+
+	private Pattern crossoverDesign = Pattern.compile("([Cc]ross(ed)?-?\\s?[Oo](ver))+");
+
+	private Pattern crossoverDesignCleaner = Pattern.compile("([Dd]esign)+|([Cc]ross(ed)?-?\\s?[Oo](ver))+|[:(),.]+");
+
+	//factorial, fully crossed + caps variation
+
+	private Pattern factorialDesign = Pattern.compile("(([Ff]actorial)|([Ff]ully\\s[Cc]rossed))+");
+
+	private Pattern factorialDesignCleaner = Pattern.compile("([Dd]esign)+|(([Ff]actorial)|([Ff]ully\\s[Cc]rossed))+|[:(),.]+");
+
+	
+	//patterns for beginning/end of strings
+
+	private Pattern beginningEndArray = Pattern.compile("^\\W+|[^\\w)]$"); //All special characters at beginning plus all special characters without closing brackets at end, because of factorial design
+
+	private Pattern beginningEnd = Pattern.compile("^\\W+|\\W+$");	//All special chars at beginning and end
+
+	private Pattern endPunctuationCleanerA = Pattern.compile("([^.!?\"']$)");	//matches when neither .!?"' at end of sentence. 
+
+	private Pattern endPunctuationCleanerB = Pattern.compile("([^!?.][\"'])$");	//need to be applied after other punctuation regex. matches when there is no !?. before "'
+
+	private Element qualityItemsElement;
+
+	Element studyElement;
+
+	private NodeList qualityItemList;
+
+	private NodeList referencesList;
+
+## Private Methods
+- private void referenceExtracting()
+- private void  designVerifyer(String str)
+- private void String[] biasAnalyser(int index, String description)
+		
