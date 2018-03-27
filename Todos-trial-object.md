@@ -16,4 +16,4 @@ Sex : How many males/ Females. Make 2 attributes, cleaned and prose. Think about
 
 Boolean that gives info on whether this trial is an RCT. info could be derived from trial design or prose. Need mor info whether all paralell/crossover and factorial designs are RCTs
 
-Other outcome objects to be stored in the outcome list: O-E and variance Generic Inverse Variance Other Data
+Other outcome objects to be stored in the outcome list: O-E and variance, Generic Inverse Variance, Other Data
