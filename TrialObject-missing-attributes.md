@@ -8,7 +8,7 @@ or other unique ID to refer to the study. This might be added from an external s
 
 
 **Duration of trial** 
--> could be taken from subgroups and/or characteristics of included studies table (Methods) 
+-> could be taken from subgroups(with care, because different subgroups have different durations of intervention. This attribute represents the whole trials length! Durations for each outcome are stored in outcome object) and/or characteristics of included studies table (Methods) 
 Should be there as 2 attributes -> prose and cleaned
 
 **Allocation** 
