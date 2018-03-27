@@ -1,7 +1,7 @@
 **Antipsychotics:**
 
 1.	Haloperidol for psychosis-induced aggression or agitation (rapid tranquillisation) 
-a.	to see how intervention/control names are cleaned
+	_-> to see how intervention/control names are cleaned_
 2.	Chlorpromazine versus Placebo for Schizophrenia
 3.	Quetiapine versus typical antipsychotic medications for schizophrenia
 4.	Trifluoperazine versus placebo for schizophrenia
@@ -15,5 +15,6 @@ a.	to see how intervention/control names are cleaned
 **Other interventions:**
 
 8.	Acupuncture for Schizophrenia
-9.	  To see how main author name is cleaned
-10.	Cognitive behavioural therapy versus other psychosocial treatments for schizophrenia
+	  _->To see how main author name is cleaned_
+9.	Cognitive behavioural therapy versus other psychosocial treatments for schizophrenia
+10.     Supportive therapy for schizophrenia
