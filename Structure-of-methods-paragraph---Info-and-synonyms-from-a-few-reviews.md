@@ -1,22 +1,29 @@
 
-##  Allocation:	random* and no further or , stratified by.., matched, no further description
+##  Allocation:	
+random* and no further or , stratified by.., matched, no further description
 
-## Blinding:	Double, double blind, no further description, researcher-blind, assessor blind
+## Blinding:	
+Double, double blind, no further description, researcher-blind, assessor blind
 Blindness:	Single, double, single-blind, rater-blinded, (rater-blind), open trial, open-label, present for some outcomes, “modified double”,  not stated
 Double blind:	Yes, no, probably yes/ no
 	
 	
 ## Design:	
-### Parallel, parallel group, (Synonyms included: non-crossover, between patient)
-### cross-over, crossover , crossed over… – () info about arms/data used
+### 
+Parallel, parallel group, (Synonyms included: non-crossover, between patient)
+### 
+cross-over, crossover , crossed over… – () info about arms/data used
 
-### factorial (int x int), (Synonym included: fully crossed)
+### 
+factorial (int x int), (Synonym included: fully crossed)
 
-## Follow-up:	Will contain a duration
+## 
+Follow-up:	Will contain a duration
 
 ## Consent:	Given (prayer review)
 
-## Duration:	Up to …
+## Duration:	
+Up to …
 Min. x*, max. x*
 Approximately x*
 At least x*
@@ -43,6 +50,8 @@ Not specified
 
 Divided by (),:
 
-## Country:	also comes up in participants section	Country, multi-centre (countries,), not reported. 
-## Setting:             also in participants section	Inpatients, outpatients, inpatients and outpatients, outpatients and inpatients, [out/in patients] of/ from …, not reported, + country
+## 
+Country:	also comes up in participants section	Country, multi-centre (countries,), not reported. 
+## 
+Setting:             also in participants section	Inpatients, outpatients, inpatients and outpatients, outpatients and inpatients, [out/in patients] of/ from …, not reported, + country
 Divided by: ,
