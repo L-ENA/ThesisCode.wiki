@@ -2,7 +2,7 @@
 protected String doi;document object identifier
 
 protected int crgID; unique ID to refer to the study
-For info on varioations of information and further info see characteristics file!
+For info on varioations of information and further info see wikipage on characteristics and structure!
 
 Duration of trial -> could be taken from subgroups, characteristics of included studies table (Methods) Should be there as 2 attributes -> prose and cleaned
 
