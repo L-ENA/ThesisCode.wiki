@@ -1,19 +1,43 @@
 # Attributes that could be added
-protected String doi;document object identifier
+_For info on variations of information and further info see wikipage on characteristics and structure!_
 
-protected int crgID; unique ID to refer to the study
-For info on varioations of information and further info see wikipage on characteristics and structure!
+**protected String doi**;document object identifier
 
-Duration of trial -> could be taken from subgroups, characteristics of included studies table (Methods) Should be there as 2 attributes -> prose and cleaned
+**protected int crgID**; 
+or other unique ID to refer to the study
 
-Allocation -> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise
 
-Blinding -> methods or possibly also participants prose. With support of risk of bias table, see "allocation"
+**Duration of trial** 
+-> could be taken from subgroups, characteristics of included studies table (Methods) Should be there as 2 attributes -> prose and cleaned
 
-Patients -> in or outpatients? or both? From prose
+**Allocation** 
+-> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise
 
-Sex : How many males/ Females. Make 2 attributes, cleaned and prose. Think about how the cleaned attribute should look like, e.g. should it say female or wom[ae]n? female could be less complicated
+**Blinding**
+-> methods or possibly also participants prose. With support of risk of bias table, see "allocation"
 
-Boolean that gives info on whether this trial is an RCT. info could be derived from trial design or prose. Need mor info whether all paralell/crossover and factorial designs are RCTs
+**Patients**
+-> in or outpatients? or both? From prose
 
-Other outcome objects to be stored in the outcome list: O-E and variance, Generic Inverse Variance, Other Data
+**Sex:**
+How many males/ Females. Make 2 attributes, cleaned and prose. Think about how the cleaned attribute should look like, e.g. should it say female or wom[ae]n? saying only female and male could be less complicated
+
+**Boolean rct**
+that gives info on whether this trial is an RCT. info could be derived from trial design or prose. Need more info whether all paralell/crossover and factorial designs are RCTs
+
+**Diagnosis:**
+to be analysed. Should be 2 attributes, cleaned diagnosis and prose
+
+**History:**
+to be analysed. mean age of onset or other info on history of disease
+
+**Characteristics of included participants**
+->to be analysed. one precise prose String might make sense here, variation might be too big . some cleaning algorithms could be applied anyway, but we need to know exactly for what to screen and what to change
+
+**Characteristics of excluded participants:**
+same as characteristics of included
+
+**Number of participants:** 
+int n. to be analysed.  beware that analysed numbers for each outcome may vary and not add up. therefore try to extract this from prose
+
+Other outcome objects to be stored in the outcome list: **O-E and variance, Generic Inverse Variance, Other Data**
