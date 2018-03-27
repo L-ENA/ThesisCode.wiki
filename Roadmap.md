@@ -122,6 +122,7 @@ private int breakBiasVerification;
 - private void String[] biasAnalyser(int index, String description)
 
 ## DichotomousOutcomeObject
+_If an Outcome is dichotomous, its data will be stored in this kind of object_
 
 ### protected attributes that are interesting for end user
 
@@ -178,6 +179,7 @@ private void controlCleaner()
 		
 
 ## ContinuousOutcomeObject
+_If an Outcome is continuous, its data will be stored in this kind of object_
 
 ### protected attributes that are interesting for end user
 
