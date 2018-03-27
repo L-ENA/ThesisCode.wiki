@@ -123,7 +123,7 @@ private int breakBiasVerification;
 
 ## DichotomousOutcomeObject
 
-### protedted attributes that are interesting for end user
+### protected attributes that are interesting for end user
 
 **protected String comparisonName**  	
 e.g. VITAMIN E versus PLACEBO
@@ -132,28 +132,89 @@ e.g. VITAMIN E versus PLACEBO
 e.g. Tardive dyskinesia: 1. Not improved to a clinically important extent. This is not cleaned data, just prose
 
 **protected String interventionGroupName**
+Is cleaned. if more that one intervention occurrs, interventions should be separated by //, e.g. haloperidol//midazolam. Same for control
 e.g. Vitamin E -> Group 1. Check if intervention is always group 1!!!!!!!!!!! Also: Vitamin e combination instead of drug name -> verify with prose
 
 **protected String interventionProse** 
 if additional prose cleaning happens this String contains the prose to double check cleaning manually
 
-	**protected String controlGroupName = "";**
+**protected String controlGroupName = "";**
 
-	**protected String controlProse = "";**
+**protected String controlProse = "";**
 
-	**protected String graphLabel1 = "";**
+**protected String graphLabel1 = "";**
 
-	**protected String graphLabel2 = "";**
+**protected String graphLabel2 = "";**
 
-	**protected String subgroupName ="";**
+**protected String subgroupName ="";**
 	
-	**protected int interventionEvents;**
+**protected int interventionEvents;**
 
-	**protected int controlEvents;**
+**protected int controlEvents;**
 
-	**protected int interventionTotalN;**
+**protected int interventionTotalN;**
 
-	**protected int controlTotalN;**
+**protected int controlTotalN;**
+	
+### private attributes to help with cleaning etc. 
+	
+	private Pattern invalidIC = Pattern.compile("(\\b[Ee]xperiment(al)?)|(\\b[Cc]ontrol(s)?)|(\\b[Cc]ombination(s)?|([Cc]omparison(s)?))");//checks the first string extracted for I/C 
+
+	private Pattern addedInfoCombinationsIC = Pattern.compile("(\\b[Cc]ombination(s)?)[:-]\\s([\\w\\d+][.])?"); //if String includes "combination" in different variations, then either : or - followed by white space followed by either single letter or one or more digits followed by full stop
+
+	private Pattern addedInfoOtherAntipsyIC = Pattern.compile("(\\b[Oo]ther\\s((a)?typic(al)?\\s)?(antipsychotic)(s)?)[:-]\\s([\\w\\d+][.])?");
+
+	private Pattern splitPattern = Pattern.compile("(\\b[Vv]ersus)+|(\\b[Vv]s[.]?)+|(\\b[Cc]ompared\\s(with|to)+)");	//splits comparison name at word boundary plus Versus, versus, Vs., Vs, ...
+	
+	private Matcher m;
+
+	private String[] splitComparison = new String[2];
+
+	private String[] splitIC = new String[2];
+
+### private methods:
+private void interventionCleaner()
+private void controlCleaner()
+		
+
+## ContinuousOutcomeObject
+
+### protected attributes that are interesting for end user
+
+**protected String comparisonName**  	
+e.g. VITAMIN E versus PLACEBO
+
+**protected String outcomeName**  	
+e.g. Tardive dyskinesia: 1. Not improved to a clinically important extent. This is not cleaned data, just prose
+
+**protected String interventionGroupName**
+Is cleaned. if more that one intervention occurrs, interventions should be separated by //, e.g. haloperidol//midazolam. Same for control
+e.g. Vitamin E -> Group 1. Check if intervention is always group 1!!!!!!!!!!! Also: Vitamin e combination instead of drug name -> verify with prose
+
+**protected String interventionProse** 
+if additional prose cleaning happens this String contains the prose to double check cleaning manually
+
+**protected String controlGroupName = "";**
+
+**protected String controlProse = "";**
+
+**protected String graphLabel1 = "";**
+
+**protected String graphLabel2 = "";**
+
+**protected String subgroupName ="";**
+	
+**protected float interventionMean;**
+
+**protected float controlMean;**
+
+**protected float interventionSD;**
+
+**protected float controlSD;**
+
+**protected int interventionTotalN;**
+
+**protected int controlTotalN;**
 	
 ### private attributes to help with cleaning etc. 
 	
