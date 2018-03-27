@@ -11,13 +11,15 @@ or other unique ID to refer to the study
 -> could be taken from subgroups, characteristics of included studies table (Methods) Should be there as 2 attributes -> prose and cleaned
 
 **Allocation** 
--> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise
+-> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise. Should be there as 2 attributes -> prose and cleaned
+
 
 **Blinding**
--> methods or possibly also participants prose. With support of risk of bias table, see "allocation"
+-> methods or possibly also participants section of characteristics table prose. With support of risk of bias table, similar to "allocation"
 
 **Patients**
--> in or outpatients? or both? From prose
+-> in or outpatients? or both? From prose, Should be there as 2 attributes -> prose and cleaned
+
 
 **Sex:**
 How many males/ Females. Make 2 attributes, cleaned and prose. Think about how the cleaned attribute should look like, e.g. should it say female or wom[ae]n? saying only female and male could be less complicated
@@ -29,7 +31,7 @@ that gives info on whether this trial is an RCT. info could be derived from tria
 to be analysed. Should be 2 attributes, cleaned diagnosis and prose
 
 **History:**
-to be analysed. mean age of onset or other info on history of disease
+to be analysed. mean age of onset or other info on history of disease. cleaning migh be hard
 
 **Characteristics of included participants**
 ->to be analysed. one precise prose String might make sense here, variation might be too big . some cleaning algorithms could be applied anyway, but we need to know exactly for what to screen and what to change
@@ -38,6 +40,6 @@ to be analysed. mean age of onset or other info on history of disease
 same as characteristics of included
 
 **Number of participants:** 
-int n. to be analysed.  beware that analysed numbers for each outcome may vary and not add up. therefore try to extract this from prose
+int n. to be analysed.  beware that analysed numbers for each outcome may vary and not add up. therefore try to extract this number anyway from prose
 
 Other outcome objects to be stored in the outcome list: **O-E and variance, Generic Inverse Variance, Other Data**
