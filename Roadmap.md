@@ -7,7 +7,7 @@ _-contains info of a single trial, all its outcomes as objects in an outcome lis
 
 protected String **mainAuthor**; Name of main author 
 
-protected int **year**; year the study was published protected String 
+protected int **year**; year the study was published 
 
 protected String **aauthorYearLetter** = ""; for comparison with MeerKatBE
 
