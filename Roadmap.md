@@ -1,9 +1,9 @@
 Classes that contain data are:
 
-# TrialObject 
+## TrialObject 
 _-contains info of a single trial, all its outcomes as objects in an outcome list and all references as objects in reference list_
 
-## protected attributes that contain data that the end user needs:
+### protected attributes that contain data that the end user needs:
 
 protected String **mainAuthor**; Name of main author 
 
@@ -71,7 +71,7 @@ protected List<Object> **outcomeList** = new ArrayList<>();///array list that wi
 
 Other attributes are going to be added, see Todo section for more info
 
-## private attributes that are used for extraction and cleaning purposes only
+### private attributes that are used for extraction and cleaning purposes only
 
 private int breakBiasVerification;
 
@@ -116,14 +116,14 @@ private int breakBiasVerification;
 
 	private NodeList referencesList;
 
-## Private Methods
+### Private Methods
 - private void referenceExtracting()
 - private void  designVerifyer(String str)
 - private void String[] biasAnalyser(int index, String description)
 
-#DichotomousOutcomeObject
+## DichotomousOutcomeObject
 
-##protedted attributes that are interesting for end user
+### protedted attributes that are interesting for end user
 
 **protected String comparisonName**  	
 e.g. VITAMIN E versus PLACEBO
@@ -155,7 +155,7 @@ if additional prose cleaning happens this String contains the prose to double ch
 
 	**protected int controlTotalN;**
 	
-##private attributes to help with cleaning etc. 
+### private attributes to help with cleaning etc. 
 	
 	private Pattern invalidIC = Pattern.compile("(\\b[Ee]xperiment(al)?)|(\\b[Cc]ontrol(s)?)|(\\b[Cc]ombination(s)?|([Cc]omparison(s)?))");//checks the first string extracted for I/C 
 
@@ -171,7 +171,7 @@ if additional prose cleaning happens this String contains the prose to double ch
 
 	private String[] splitIC = new String[2];
 
-##private methods:
+### private methods:
 private void interventionCleaner()
 private void controlCleaner()
 		
