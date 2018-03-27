@@ -4,7 +4,7 @@ _For info on variations of information and further info see wikipage on characte
 **protected String doi**;document object identifier
 
 **protected int crgID**; 
-or other unique ID to refer to the study
+or other unique ID to refer to the study. This might be added from an external source, most likely the groups trial register (Access database with unique IDs for each study. This could be archieved by linking the 2 databases)
 
 
 **Duration of trial** 
