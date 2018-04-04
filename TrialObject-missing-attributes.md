@@ -44,7 +44,8 @@ that gives info on whether this trial is an RCT. info could be derived from tria
 
 **Diagnosis:**
 to be analysed.Could use some specific regexes for cleaning
-Should be 2 attributes, cleaned diagnosis and prose
+Should be 3 attributes, cleaned diagnosis, cleaned assesment criteria and prose
+String[] with all cleaned diagnosis and eventually number of parients with the specific diagnosis, String[] with diagnostic criteria (e.g. DSM OR ICD version)
 
 **History:**
 to be analysed. mean age of onset or other info on history of disease. cleaning migh be hard
