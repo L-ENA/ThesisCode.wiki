@@ -23,14 +23,16 @@ Should be there as 2 attributes -> prose and cleaned
 -> from Methods prose of included studies table. can be verified or extracted also from risk of bias table. this would be more precise. 
 Should be there as 2 attributes -> prose and cleaned
 
+**Design**
+until now, trial design is 3 separate boolean. Enum could make more sense here.
 
 **Blinding**
 -> methods or possibly also participants section of characteristics table prose. With support of risk of bias table, similar to "allocation"
 Should be there as 2 attributes -> prose and cleaned
 
-**Patients**
--> in or outpatients? or both? From prose, 
-Should be there as 2 attributes -> prose and cleaned
+**Setting**
+-> From prose, 
+Should be there as 2 attributes -> prose and cleaned.from char of included studies table. Cleaned could be Enum -> inpatients, outpatients, in- and outpatients, not clear.
 
 
 **Sex:**
