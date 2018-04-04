@@ -9,11 +9,7 @@ or other unique ID to refer to the study. This might be added from an external s
 **multicentre**
 boolean, take from trial design and countries list
 
-**SexFemales**
-String since it could be percentages
 
-**sexMales**
-String since it could be percentages
 
 **Duration of trial** 
 -> could be taken from subgroups(with care, because different subgroups have different durations of intervention. This attribute represents the whole trials length! Durations for each outcome are stored in outcome object) and/or characteristics of included studies table (Methods) 
@@ -37,7 +33,11 @@ Should be there as 2 attributes -> prose and cleaned.from char of included studi
 
 **Sex:**
 How many males/ Females. Make 2 attributes, cleaned and prose. Think about how the cleaned attribute should look like, e.g. should it say female or wom[ae]n? saying only female and male could be less complicated
-Should be there as 2 attributes -> prose and cleaned
+**SexFemales**
+String since it could be percentages
+
+**sexMales**
+String since it could be percentages
 
 **Boolean rct**
 that gives info on whether this trial is an RCT. info could be derived from trial design or prose. Need more info whether all paralell/crossover and factorial designs are RCTs
