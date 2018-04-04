@@ -7,12 +7,12 @@ _For info on variations of information and further info see wikipage on characte
 or other unique ID to refer to the study. This might be added from an external source, most likely the groups trial register (Access database with unique IDs for each study. This could be archieved by linking the 2 databases)
 
 **multicentre**
- boolean, take from trial design and countries list
+boolean, take from trial design and countries list
 
-**SexFemales, **
+**SexFemales**
 String since it could be percentages
 
-**sexMales, **
+**sexMales**
 String since it could be percentages
 
 **Duration of trial** 
