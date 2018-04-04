@@ -6,11 +6,14 @@ _For info on variations of information and further info see wikipage on characte
 **protected int crgID**; 
 or other unique ID to refer to the study. This might be added from an external source, most likely the groups trial register (Access database with unique IDs for each study. This could be archieved by linking the 2 databases)
 
-**multicentre, boolean, take from trial design and countries list**
+**multicentre**
+ boolean, take from trial design and countries list
 
-**SexFemales, String since it could be percentages**
+**SexFemales, **
+String since it could be percentages
 
-**sexMales, String since it could be percentages**
+**sexMales, **
+String since it could be percentages
 
 **Duration of trial** 
 -> could be taken from subgroups(with care, because different subgroups have different durations of intervention. This attribute represents the whole trials length! Durations for each outcome are stored in outcome object) and/or characteristics of included studies table (Methods) 
